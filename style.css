@@ -1,0 +1,14 @@
+img{
+    width: 300px;
+}
+div{
+
+    width: 500px;
+    height: 750;
+
+    background-color: hotpink;
+    border: 2x solid black;
+    float: left;
+    margin: 50px;
+    padding: 30px;;
+}
